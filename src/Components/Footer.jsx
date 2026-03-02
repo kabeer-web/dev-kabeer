@@ -20,14 +20,27 @@ const Footer = () => {
 
           {/* Social Links */}
           <div className="flex items-center gap-4">
-            <a href="#" className="p-3 bg-slate-50 rounded-xl text-slate-500 hover:bg-indigo-50 hover:text-indigo-600 transition-colors">
-                <Linkedin size={18} />
+            <a 
+              href="https://www.linkedin.com/in/kabeer-qadir-7a9a072b3/" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="p-3 bg-slate-50 rounded-xl text-slate-500 hover:bg-indigo-50 hover:text-indigo-600 transition-colors"
+            >
+              <Linkedin size={18} />
             </a>
-            <a href="#" className="p-3 bg-slate-50 rounded-xl text-slate-500 hover:bg-slate-900 hover:text-white transition-colors">
-                <Github size={18} />
+            <a 
+              href="https://github.com/kabeer-web" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="p-3 bg-slate-50 rounded-xl text-slate-500 hover:bg-slate-900 hover:text-white transition-colors"
+            >
+              <Github size={18} />
             </a>
-            <a href="mailto:kabeer@email.com" className="p-3 bg-slate-50 rounded-xl text-slate-500 hover:bg-rose-50 hover:text-rose-600 transition-colors">
-                <Mail size={18} />
+            <a 
+              href="mailto:kabeerai9090@gmail.com" 
+              className="p-3 bg-slate-50 rounded-xl text-slate-500 hover:bg-rose-50 hover:text-rose-600 transition-colors"
+            >
+              <Mail size={18} />
             </a>
           </div>
 

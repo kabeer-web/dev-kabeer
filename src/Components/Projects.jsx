@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Layers, Cpu, Box, Zap, Database, BrainCircuit, ExternalLink } from 'lucide-react';
+import { Layers, Cpu, Box, Zap, Database, BrainCircuit, ExternalLink, ArrowUpRight } from 'lucide-react';
 
 const projects = [
   {
@@ -54,6 +54,8 @@ const projects = [
 ];
 
 const Projects = () => {
+  const dashboardLink = "https://ar-admin-pannel.vercel.app/";
+
   return (
     <section id="projects" className="py-24 bg-slate-50 px-6">
       <div className="max-w-7xl mx-auto">
@@ -86,7 +88,7 @@ const Projects = () => {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ delay: index * 0.1, duration: 0.5, ease: "easeOut" }}
               whileHover={{ y: -8 }}
-              className="group flex flex-col h-full bg-white rounded-[2rem] overflow-hidden border border-slate-100 shadow-[0_10px_30px_rgba(0,0,0,0.03)] hover:shadow-[0_20px_50px_rgba(99,102,241,0.1)] transition-all duration-500"
+              className="group flex flex-col h-full bg-white rounded-[2.5rem] overflow-hidden border border-slate-100 shadow-[0_10px_30px_rgba(0,0,0,0.03)] hover:shadow-[0_20px_50px_rgba(99,102,241,0.1)] transition-all duration-500"
             >
               {/* Image Container */}
               <div className="relative h-64 overflow-hidden">
@@ -96,17 +98,12 @@ const Projects = () => {
                   className="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-indigo-600/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                
-                {/* External Link Overlay */}
-                <div className="absolute top-4 right-4 p-2.5 bg-white/70 backdrop-blur-sm rounded-xl text-slate-700 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                    <ExternalLink size={18} />
-                </div>
               </div>
 
               {/* Content Container */}
               <div className="p-8 flex flex-col flex-grow">
                 <div className="flex items-center gap-3 mb-5">
-                   <div className="p-3 bg-indigo-50 text-indigo-600 rounded-2xl">
+                   <div className="p-3 bg-indigo-50 text-indigo-600 rounded-2xl group-hover:bg-indigo-600 group-hover:text-white transition-colors duration-300">
                       {project.icon}
                    </div>
                    <div className="h-[1px] flex-grow bg-slate-100" />
@@ -116,9 +113,19 @@ const Projects = () => {
                   {project.title}
                 </h3>
                 
-                <p className="text-slate-600 text-sm leading-relaxed mb-8 flex-grow">
+                <p className="text-slate-600 text-sm leading-relaxed mb-6">
                   {project.description}
                 </p>
+
+                {/* THE NEW BUTTON */}
+                <a 
+                  href={dashboardLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 mb-8 px-6 py-3 bg-slate-950 text-white text-sm font-bold rounded-xl hover:bg-indigo-600 transition-all active:scale-95 w-fit"
+                >
+                  Explore Matrix <ArrowUpRight size={16} />
+                </a>
                 
                 {/* Tech Stack Footer */}
                 <div className="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-100">

@@ -32,9 +32,28 @@ const Hero = () => {
             
             {/* Socials */}
             <div className="flex gap-5 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
-              <a href="#" className="text-slate-400 hover:text-indigo-600 transition-colors"><Linkedin size={22} /></a>
-              <a href="#" className="text-slate-400 hover:text-slate-900 transition-colors"><Github size={22} /></a>
-              <a href="mailto:kabeer@example.com" className="text-slate-400 hover:text-rose-600 transition-colors"><Mail size={22} /></a>
+              <a 
+                href="https://www.linkedin.com/in/kabeer-qadir-7a9a072b3/" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-slate-400 hover:text-indigo-600 transition-colors"
+              >
+                <Linkedin size={22} />
+              </a>
+              <a 
+                href="https://github.com/kabeer-web" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-slate-400 hover:text-slate-900 transition-colors"
+              >
+                <Github size={22} />
+              </a>
+              <a 
+                href="mailto:kabeerai9090@gmail.com" 
+                className="text-slate-400 hover:text-rose-600 transition-colors"
+              >
+                <Mail size={22} />
+              </a>
             </div>
           </motion.div>
 
